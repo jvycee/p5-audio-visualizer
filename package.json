@@ -7,9 +7,16 @@
     "start": "electron .",
     "web": "python3 -m http.server 8000",
     "serve": "npx live-server --port=8000",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "check:audit-floors": "node scripts/check-audit-floors.mjs"
   },
-  "keywords": ["p5js", "audio", "visualizer", "logic-pro", "electron"],
+  "keywords": [
+    "p5js",
+    "audio",
+    "visualizer",
+    "logic-pro",
+    "electron"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
