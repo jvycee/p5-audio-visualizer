@@ -32,5 +32,8 @@
     "mac": {
       "category": "public.app-category.music"
     }
+  },
+  "overrides": {
+    "cross-spawn@<7.1.1": "^7.1.1"
   }
 }
