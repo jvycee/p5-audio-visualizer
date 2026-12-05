@@ -4,6 +4,7 @@
   "description": "Albuquerque sunset cyberpunk audio visualizer for Logic Pro audio",
   "main": "main.js",
   "scripts": {
+    "check:audit-floors": "node scripts/check-audit-floors.mjs",
     "start": "electron .",
     "web": "python3 -m http.server 8000",
     "serve": "npx live-server --port=8000",
@@ -25,5 +26,8 @@
     "mac": {
       "category": "public.app-category.music"
     }
+  },
+  "overrides": {
+    "cross-spawn@<7.1.1": "^7.1.1"
   }
 }
